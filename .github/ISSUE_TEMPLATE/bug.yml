@@ -89,10 +89,11 @@ body:
   - type: textarea
     id: files
     attributes:
-      label: Log and results
+      label: Report
       description: |
-        In AcoustiCurve, open Settings and press **Show folder**. Put `acousticurve.log` and both files of the result, `Results <day>.json` and `Results <day>.spectra.npz`, into one zip file and drag it here. They show us what happened and why a result was wrong.
-        They hold no sound. They do have the names of your fans and of your microphone: look at them first if one could carry your own name.
+        In AcoustiCurve, open Settings and press **Save a report**. It makes one zip file: drag it here. It shows us what happened and why a result was wrong.
+        It holds no sound. It does have the names of your fans, your microphone and your FanControl config: look at them first if one could carry your own name.
+        Does AcoustiCurve not start? Then drag `acousticurve.log` here, from the folder `data` beside the program.
         Please do not attach recordings. They may contain speech.
   - type: dropdown
     id: again
