@@ -7,6 +7,6 @@ AcoustiCurve runs each fan from slow to fast, records it with your webcam, heads
 you which speeds to avoid. It runs on Windows and controls the fans through
 [FanControl](https://github.com/Rem0o/FanControl.Releases).
 
-[Download the first version](https://github.com/acousticurve/acousticurve/releases), 0.0.1. It is free and portable:
-unzip it and run it. So far it has only been tested on one real PC, so please read
-[Try the first version](https://github.com/acousticurve/acousticurve/blob/main/docs/testing-0.0.1.md) first.
+[Download it](https://github.com/acousticurve/acousticurve/releases). It is free and portable: unzip it and run it. This
+is an early version that has only been tested on one real PC, so please read [Try an early
+version](https://github.com/acousticurve/acousticurve/blob/main/docs/testing-0.0.1.md) first.

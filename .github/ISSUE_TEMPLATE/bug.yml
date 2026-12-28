@@ -35,7 +35,7 @@ body:
     attributes:
       label: AcoustiCurve version
       description: It is in the name of the zip file you downloaded.
-      placeholder: "0.0.1"
+      placeholder: "0.0.2"
     validations:
       required: true
   - type: input
