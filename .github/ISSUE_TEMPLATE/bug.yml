@@ -35,7 +35,7 @@ body:
     attributes:
       label: AcoustiCurve version
       description: The name of the zip you downloaded has it.
-      placeholder: "0.1.0"
+      placeholder: "0.0.1"
     validations:
       required: true
   - type: input
@@ -77,7 +77,7 @@ body:
   - type: input
     id: board
     attributes:
-      label: Mainboard
+      label: Mainboard, processor and graphics card
       description: Maker and model. For a complete PC or laptop, its model.
     validations:
       required: true
@@ -87,11 +87,12 @@ body:
       label: Fans
       description: Which fans did you test, and what is connected to them? Mention splitters, hubs and pumps.
   - type: textarea
-    id: log
+    id: files
     attributes:
-      label: Log
+      label: Log and results
       description: |
-        Drag `acousticurve.log` here, or paste its last lines. It is in the `data` folder beside the program. Read it first: it can contain folder names, and with them your Windows user name.
+        In AcoustiCurve, open Settings and press **Show folder**. Put `acousticurve.log` and both files of the result, `Results <day>.json` and `Results <day>.spectra.npz`, into one zip file and drag it here. They show us what happened and why a result was wrong.
+        They hold no sound. They do have the names of your fans and of your microphone: look at them first if one could carry your own name.
         Please do not attach recordings. They may contain speech.
   - type: dropdown
     id: again
