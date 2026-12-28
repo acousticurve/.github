@@ -1,12 +1,12 @@
 name: Bug report
-description: Something does not work, or a result is wrong
+description: Something doesn't work, or a result is wrong
 body:
   - type: markdown
     attributes:
       value: |
-        **Are your fans too slow now?** Open FanControl and choose your own config.
+        **Are your fans too slow right now?** Open FanControl and load your own config.
 
-        If fans stayed slow after a test, or your FanControl config was changed, please report it in private: open the Security tab and choose "Report a vulnerability".
+        If fans stayed slow after a test, or your FanControl config was changed, please report it privately: open the Security tab and choose "Report a vulnerability".
   - type: textarea
     id: what
     attributes:
@@ -22,10 +22,10 @@ body:
         - Starting AcoustiCurve
         - Finding FanControl
         - Microphone
-        - Choosing fans
+        - Selecting fans
         - Sound test
         - Results
-        - Live sound
+        - Live spectrum
         - Analysing recordings on the command line
         - Somewhere else
     validations:
@@ -34,7 +34,7 @@ body:
     id: version
     attributes:
       label: AcoustiCurve version
-      description: The name of the zip you downloaded has it.
+      description: It is in the name of the zip file you downloaded.
       placeholder: "0.0.1"
     validations:
       required: true
@@ -58,13 +58,13 @@ body:
       label: What kind of microphone?
       options:
         - Webcam
-        - Headset with a cable
-        - Headset with its own USB radio stick
+        - Wired headset
+        - Wireless headset with a USB dongle
         - Bluetooth headset
         - Built into the laptop or monitor
-        - Microphone on the desk
+        - Desk microphone
         - Measurement microphone
-        - Virtual input made by another program
+        - Virtual microphone created by another program
         - Not sure
         - It has nothing to do with the microphone
     validations:
@@ -73,12 +73,12 @@ body:
     id: microphone-name
     attributes:
       label: Name of the microphone
-      description: As AcoustiCurve shows it. Leave out your own name if it is in there.
+      description: As shown in AcoustiCurve. Leave out your own name if it contains it.
   - type: input
     id: board
     attributes:
-      label: Mainboard, processor and graphics card
-      description: Maker and model. For a complete PC or laptop, its model.
+      label: Motherboard, CPU and GPU
+      description: Brand and model. For a prebuilt PC or laptop, its model name.
     validations:
       required: true
   - type: textarea
@@ -91,16 +91,16 @@ body:
     attributes:
       label: Report
       description: |
-        In AcoustiCurve, open Settings and press **Save a report**. It makes one zip file: drag it here. It shows us what happened and why a result was wrong.
-        It holds no sound. It does have the names of your fans, your microphone and your FanControl config: look at them first if one could carry your own name.
-        Does AcoustiCurve not start? Then drag `acousticurve.log` here, from the folder `data` beside the program.
-        Please do not attach recordings. They may contain speech.
+        In AcoustiCurve, press **Share** on the Results page, then **Save a report**. If you have no result, use **Settings**. This creates one zip file. Drag it here.
+        It contains no audio, but it does contain the names of your fans, microphone and FanControl config. Check them first if one of them could include your own name.
+        If AcoustiCurve doesn't start, drag `acousticurve.log` here instead. It is in the `data` folder next to the program.
+        Please don't attach recordings. They may contain speech.
   - type: dropdown
     id: again
     attributes:
-      label: Does it happen again?
+      label: How often does it happen?
       options:
         - Every time
         - Sometimes
-        - It happened once
-        - I have not tried
+        - Only once
+        - I haven't tried again

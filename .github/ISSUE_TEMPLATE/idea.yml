@@ -5,7 +5,7 @@ body:
     id: goal
     attributes:
       label: What are you trying to do?
-      description: The problem, before the solution.
+      description: Describe the problem first, then your solution.
     validations:
       required: true
   - type: textarea
@@ -17,9 +17,9 @@ body:
   - type: textarea
     id: now
     attributes:
-      label: What do you do now instead?
+      label: What do you do at the moment?
   - type: input
     id: setup
     attributes:
       label: Your PC, if it matters
-      description: Fans, microphone, mainboard.
+      description: Fans, microphone, motherboard.

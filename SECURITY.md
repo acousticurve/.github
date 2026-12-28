@@ -1,18 +1,19 @@
 # Security
 
-AcoustiCurve slows fans, so its faults can affect hardware as well as data. Please report these in private:
+AcoustiCurve slows down and stops fans, so a bug can affect hardware as well as data. Please report these privately:
 
-- fans that stay slow, or on the test's settings, after a test has ended, been stopped or crashed;
-- a test that goes on although a part of the PC is too hot;
-- a change to somebody's own FanControl config;
-- sound that is saved or sent;
-- a way for another program or user to run something through AcoustiCurve.
+- fans that stay slow or stopped, or stay on the test config, after a test has finished, been stopped or crashed;
+- a test that continues although a part of the PC is too hot;
+- a change to a user's own FanControl config;
+- audio that is saved or sent;
+- a way for another program or user to run code through AcoustiCurve.
 
 **How:** open the Security tab of the repository concerned and choose "Report a vulnerability". Only you and the
-maintainers can see the report. Say which versions of AcoustiCurve and FanControl you use, what you did and what
+maintainers can see the report. Include your versions of AcoustiCurve and FanControl, what you did and what
 happened.
 
-**If your fans are too slow now,** open FanControl and choose your own config. That gives the fans back at once.
+**If your fans are too slow right now,** open FanControl and load your own config. That restores your fan settings
+immediately.
 
-FanControl is a separate program by somebody else. Report its own faults
-[there](https://github.com/Rem0o/FanControl.Releases/issues).
+FanControl is a separate program by a different developer. Report bugs in FanControl
+[on its own page](https://github.com/Rem0o/FanControl.Releases/issues).
