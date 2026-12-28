@@ -1,0 +1,104 @@
+name: Bug report
+description: Something does not work, or a result is wrong
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Are your fans too slow now?** Open FanControl and choose your own config.
+
+        If fans stayed slow after a test, or your FanControl config was changed, please report it in private: open the Security tab and choose "Report a vulnerability".
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What did you do, what did you expect, and what did AcoustiCurve do or say instead?
+    validations:
+      required: true
+  - type: dropdown
+    id: where
+    attributes:
+      label: Where did it happen?
+      options:
+        - Starting AcoustiCurve
+        - Finding FanControl
+        - Microphone
+        - Choosing fans
+        - Sound test
+        - Results
+        - Live sound
+        - Analysing recordings on the command line
+        - Somewhere else
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: AcoustiCurve version
+      description: The name of the zip you downloaded has it.
+      placeholder: "0.1.0"
+    validations:
+      required: true
+  - type: input
+    id: fancontrol
+    attributes:
+      label: FanControl version
+      placeholder: V291, .NET 10 edition
+    validations:
+      required: true
+  - type: input
+    id: windows
+    attributes:
+      label: Windows version
+      placeholder: Windows 11 25H2
+    validations:
+      required: true
+  - type: dropdown
+    id: microphone
+    attributes:
+      label: What kind of microphone?
+      options:
+        - Webcam
+        - Headset with a cable
+        - Headset with its own USB radio stick
+        - Bluetooth headset
+        - Built into the laptop or monitor
+        - Microphone on the desk
+        - Measurement microphone
+        - Virtual input made by another program
+        - Not sure
+        - It has nothing to do with the microphone
+    validations:
+      required: true
+  - type: input
+    id: microphone-name
+    attributes:
+      label: Name of the microphone
+      description: As AcoustiCurve shows it. Leave out your own name if it is in there.
+  - type: input
+    id: board
+    attributes:
+      label: Mainboard
+      description: Maker and model. For a complete PC or laptop, its model.
+    validations:
+      required: true
+  - type: textarea
+    id: fans
+    attributes:
+      label: Fans
+      description: Which fans did you test, and what is connected to them? Mention splitters, hubs and pumps.
+  - type: textarea
+    id: log
+    attributes:
+      label: Log
+      description: |
+        Drag `acousticurve.log` here, or paste its last lines. It is in the `data` folder beside the program. Read it first: it can contain folder names, and with them your Windows user name.
+        Please do not attach recordings. They may contain speech.
+  - type: dropdown
+    id: again
+    attributes:
+      label: Does it happen again?
+      options:
+        - Every time
+        - Sometimes
+        - It happened once
+        - I have not tried
