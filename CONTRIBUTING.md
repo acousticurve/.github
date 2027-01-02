@@ -23,7 +23,8 @@ and showing exact dB(A) values with a microphone that can't measure them.
 
 For anything larger than a small fix, open an issue first, so nobody spends time on something that doesn't fit.
 
-`docs/developing.md` in the app's repository explains how to set it up, test it and build it. For a pull request:
+[Developing](https://acousticurve.github.io/acousticurve/developing.html) explains how to set up the app, test it and build
+it. For a pull request:
 
 - one change at a time, with tests;
 - the tests and `uv run prek run --all-files` pass;

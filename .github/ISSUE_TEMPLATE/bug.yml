@@ -21,11 +21,17 @@ body:
       options:
         - Starting AcoustiCurve
         - Finding FanControl
-        - Microphone
         - Selecting fans
+        - Microphone or position check
         - Sound test
         - Results
+        - Cooling test
+        - New curves
         - Live spectrum
+        - Recording sensors
+        - Saved results
+        - Settings or looking for a new version
+        - AI assistant (MCP)
         - Analysing recordings on the command line
         - Somewhere else
     validations:
@@ -35,7 +41,7 @@ body:
     attributes:
       label: AcoustiCurve version
       description: It is in the name of the zip file you downloaded.
-      placeholder: "0.0.2"
+      placeholder: "0.1.3"
     validations:
       required: true
   - type: input
