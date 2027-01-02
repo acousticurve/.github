@@ -1,5 +1,6 @@
 name: Bug report
 description: Something doesn't work, or a result is wrong
+labels: [bug]
 body:
   - type: markdown
     attributes:

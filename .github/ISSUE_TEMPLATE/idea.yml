@@ -1,5 +1,6 @@
 name: Idea
 description: Something AcoustiCurve could do, or do better
+labels: [enhancement]
 body:
   - type: textarea
     id: goal

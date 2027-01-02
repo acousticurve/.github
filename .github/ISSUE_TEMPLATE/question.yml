@@ -1,0 +1,27 @@
+name: Question
+description: How something works, or what a result means
+labels: [question]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        The [docs](https://acousticurve.github.io/acousticurve/) have a search and may answer it right away.
+
+        **Are your fans too slow right now?** Open FanControl and load your own config.
+  - type: textarea
+    id: question
+    attributes:
+      label: What would you like to know?
+      description: If it is about a result, say what the page shows. A screenshot helps. Check it for your own name first.
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: AcoustiCurve version
+      placeholder: "0.1.3"
+  - type: input
+    id: setup
+    attributes:
+      label: Your PC, if it matters
+      description: Fans, microphone, motherboard, CPU and GPU.

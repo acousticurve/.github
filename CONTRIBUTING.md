@@ -1,6 +1,6 @@
 # Contributing
 
-Bug reports, ideas and code are welcome.
+Bug reports, questions, ideas and code are welcome.
 
 ## Report a bug
 
@@ -11,6 +11,10 @@ of your fans, microphone and FanControl config.
 Don't attach recordings of your room. They may contain speech.
 
 If a bug could leave someone's fans slow or stopped, follow [SECURITY.md](SECURITY.md) instead.
+
+## Ask a question
+
+Look into the [docs](https://acousticurve.github.io/acousticurve/) first. If they don't answer it, use the question form.
 
 ## Suggest something
 
